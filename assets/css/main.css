@@ -1044,6 +1044,370 @@ section,
   }
 }
 
+/*--------------------------------------------------------------
+# Per-game row themes
+# A row with data-row-theme becomes a card in that game's style.
+# Each theme only sets the --row-* variables below.
+--------------------------------------------------------------*/
+.portfolio .project-row[data-row-theme] {
+  --row-title-font: var(--heading-font);
+  --row-title-style: normal;
+  --row-title-weight: 700;
+  --row-title-size: 30px;
+  --row-title-glow: none;
+  margin: 28px 0;
+  padding: 48px 44px;
+  border-radius: 22px;
+  background: var(--row-bg);
+  color: var(--row-text);
+  box-shadow: 0 22px 50px rgba(5, 13, 24, 0.22);
+}
+
+.portfolio .project-row[data-row-theme],
+.portfolio .project-row[data-row-theme] + .project-row {
+  border-top: 0;
+}
+
+.portfolio .project-row[data-row-theme] .project-title {
+  font-family: var(--row-title-font);
+  font-style: var(--row-title-style);
+  font-weight: var(--row-title-weight);
+  font-size: var(--row-title-size);
+  color: var(--row-heading);
+  text-shadow: var(--row-title-glow);
+}
+
+.portfolio .project-row[data-row-theme] .project-summary {
+  color: var(--row-text);
+}
+
+.portfolio .project-row[data-row-theme] .portfolio-contributions {
+  color: var(--row-muted);
+}
+
+.portfolio .project-row[data-row-theme] .portfolio-contributions li::before {
+  background: var(--row-accent);
+}
+
+.portfolio .project-row[data-row-theme] .project-tags li {
+  border: 1px solid var(--row-tag-border);
+  background: var(--row-tag-bg);
+  color: var(--row-tag-text);
+}
+
+.portfolio .project-row[data-row-theme] .project-media {
+  box-shadow: var(--row-media-shadow);
+}
+
+.portfolio .project-row[data-row-theme] .project-btn {
+  border-color: var(--row-btn-border);
+  color: var(--row-heading);
+}
+
+.portfolio .project-row[data-row-theme] .project-btn:hover {
+  border-color: var(--row-accent);
+  color: var(--row-accent);
+}
+
+.portfolio .project-row[data-row-theme] .project-btn-primary,
+.portfolio .project-row[data-row-theme] .project-btn-primary:hover {
+  border-color: var(--row-accent);
+  background: var(--row-accent);
+  color: var(--row-on-accent);
+}
+
+.portfolio .project-row[data-row-theme] .project-btn-primary:hover {
+  filter: brightness(1.12);
+}
+
+.portfolio .project-row[data-row-theme] .project-media:hover .project-play,
+.portfolio .project-row[data-row-theme] .project-media:focus-visible .project-play {
+  background: var(--row-accent);
+  color: var(--row-on-accent);
+}
+
+/* Tron BattleTanks: black arcade screen, faint blue maze grid, neon green */
+.portfolio .project-row[data-row-theme="tron"] {
+  --row-bg:
+    linear-gradient(rgba(36, 60, 160, 0.16) 1px, transparent 1px) 0 0 / 28px 28px,
+    linear-gradient(90deg, rgba(36, 60, 160, 0.16) 1px, transparent 1px) 0 0 / 28px 28px,
+    #04060b;
+  --row-text: #d4dccf;
+  --row-muted: #a9b5a6;
+  --row-heading: #4dff3a;
+  --row-accent: #39e62a;
+  --row-on-accent: #04060b;
+  --row-tag-bg: rgba(57, 230, 42, 0.08);
+  --row-tag-border: rgba(57, 230, 42, 0.45);
+  --row-tag-text: #7dff70;
+  --row-btn-border: rgba(77, 255, 58, 0.45);
+  --row-media-shadow: 0 0 0 2px rgba(57, 230, 42, 0.35), 0 0 36px rgba(57, 230, 42, 0.18);
+  --row-title-font: "Silkscreen", monospace;
+  --row-title-weight: 700;
+  --row-title-size: 30px;
+  --row-title-glow: 0 0 14px rgba(77, 255, 58, 0.45);
+}
+
+/* StrikeMania: deep red arcade grid with a warm glow, italic arcade title */
+.portfolio .project-row[data-row-theme="strikemania"] {
+  --row-bg:
+    radial-gradient(ellipse at 70% 30%, rgba(255, 120, 40, 0.22), transparent 55%),
+    linear-gradient(rgba(255, 80, 60, 0.09) 1px, transparent 1px) 0 0 / 34px 34px,
+    linear-gradient(90deg, rgba(255, 80, 60, 0.09) 1px, transparent 1px) 0 0 / 34px 34px,
+    linear-gradient(160deg, #3d0707, #170202);
+  --row-text: #f4dccf;
+  --row-muted: #dcb9a8;
+  --row-heading: #ffffff;
+  --row-accent: #ffb21f;
+  --row-on-accent: #2a0503;
+  --row-tag-bg: rgba(255, 178, 31, 0.1);
+  --row-tag-border: rgba(255, 178, 31, 0.45);
+  --row-tag-text: #ffc85a;
+  --row-btn-border: rgba(255, 255, 255, 0.35);
+  --row-media-shadow: 0 0 0 2px rgba(255, 140, 40, 0.4), 0 0 40px rgba(255, 90, 30, 0.3);
+  --row-title-font: "Orbitron", sans-serif;
+  --row-title-style: italic;
+  --row-title-weight: 800;
+  --row-title-size: 32px;
+  --row-title-glow: 0 0 18px rgba(255, 150, 40, 0.55);
+}
+
+/* Shiver Thy Timbers: deep sea teal, parchment text, ghostly green accent */
+.portfolio .project-row[data-row-theme="shiver"] {
+  --row-bg:
+    radial-gradient(ellipse at 25% 20%, rgba(95, 211, 181, 0.16), transparent 50%),
+    radial-gradient(ellipse at 80% 100%, rgba(0, 0, 0, 0.35), transparent 60%),
+    linear-gradient(170deg, #143c40, #0a2326);
+  --row-text: #efe3c6;
+  --row-muted: #d3c7a9;
+  --row-heading: #f5ead0;
+  --row-accent: #5fd3b5;
+  --row-on-accent: #0a2326;
+  --row-tag-bg: rgba(239, 227, 198, 0.08);
+  --row-tag-border: rgba(239, 227, 198, 0.35);
+  --row-tag-text: #efe3c6;
+  --row-btn-border: rgba(239, 227, 198, 0.4);
+  --row-media-shadow: 0 0 0 2px rgba(95, 211, 181, 0.3), 0 18px 40px rgba(0, 0, 0, 0.45);
+  --row-title-font: "Pirata One", serif;
+  --row-title-weight: 400;
+  --row-title-size: 44px;
+  --row-title-glow: 0 0 20px rgba(95, 211, 181, 0.35);
+}
+
+/* Color-A-Cube: light and playful, pastel voxel squares, chunky logo-style title */
+.portfolio .project-row[data-row-theme="colorcube"] {
+  --row-bg:
+    linear-gradient(45deg, rgba(47, 111, 214, 0.06) 25%, transparent 25%, transparent 75%, rgba(47, 111, 214, 0.06) 75%) 0 0 / 36px 36px,
+    linear-gradient(45deg, rgba(255, 159, 28, 0.07) 25%, transparent 25%, transparent 75%, rgba(255, 159, 28, 0.07) 75%) 18px 18px / 36px 36px,
+    linear-gradient(160deg, #fff8ea, #eef4ff);
+  --row-text: #2b3350;
+  --row-muted: #4a5272;
+  --row-heading: #1d2b5c;
+  --row-accent: #ff9f1c;
+  --row-on-accent: #1d2b5c;
+  --row-tag-bg: rgba(47, 111, 214, 0.1);
+  --row-tag-border: rgba(47, 111, 214, 0.35);
+  --row-tag-text: #1f4fa8;
+  --row-btn-border: rgba(29, 43, 92, 0.3);
+  --row-media-shadow: 0 0 0 4px #1d2b5c, 0 18px 36px rgba(29, 43, 92, 0.25);
+  --row-title-font: "Lilita One", sans-serif;
+  --row-title-weight: 400;
+  --row-title-size: 40px;
+  --row-title-glow: 3px 3px 0 #ffc23d;
+}
+
+/* Pyroclast: smoky slate sky with an ember glow, technical title */
+.portfolio .project-row[data-row-theme="pyroclast"] {
+  --row-bg:
+    radial-gradient(ellipse at 85% 110%, rgba(255, 90, 31, 0.32), transparent 55%),
+    radial-gradient(ellipse at 20% 0%, rgba(200, 210, 225, 0.12), transparent 55%),
+    linear-gradient(170deg, #2b3038, #121417);
+  --row-text: #e3e6ea;
+  --row-muted: #b9bfc8;
+  --row-heading: #ffffff;
+  --row-accent: #ff6a2b;
+  --row-on-accent: #160b06;
+  --row-tag-bg: rgba(255, 106, 43, 0.1);
+  --row-tag-border: rgba(255, 106, 43, 0.45);
+  --row-tag-text: #ff9a6b;
+  --row-btn-border: rgba(255, 255, 255, 0.3);
+  --row-media-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12), 0 0 44px rgba(255, 106, 43, 0.25);
+  --row-title-font: "Chakra Petch", sans-serif;
+  --row-title-size: 34px;
+  --row-title-glow: 0 0 22px rgba(255, 106, 43, 0.4);
+}
+
+.portfolio .project-row[data-row-theme="pyroclast"] .project-title {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Car Dodger: asphalt with a yellow lane line, comic title like the logo */
+.portfolio .project-row[data-row-theme="cardodger"] {
+  --row-bg:
+    repeating-linear-gradient(180deg, #ffd400 0 34px, transparent 34px 64px) 0 0 / 6px 100% no-repeat,
+    radial-gradient(ellipse at 70% 20%, rgba(255, 255, 255, 0.06), transparent 60%),
+    linear-gradient(170deg, #3a3e44, #24272b);
+  --row-text: #eceef0;
+  --row-muted: #c5c9ce;
+  --row-heading: #ffd400;
+  --row-accent: #ffd400;
+  --row-on-accent: #1d1f22;
+  --row-tag-bg: rgba(255, 212, 0, 0.1);
+  --row-tag-border: rgba(255, 212, 0, 0.45);
+  --row-tag-text: #ffe24d;
+  --row-btn-border: rgba(255, 255, 255, 0.35);
+  --row-media-shadow: 0 0 0 3px #ffd400, 0 18px 36px rgba(0, 0, 0, 0.4);
+  --row-title-font: "Bangers", sans-serif;
+  --row-title-weight: 400;
+  --row-title-size: 46px;
+  --row-title-glow: 3px 3px 0 #000;
+}
+
+.portfolio .project-row[data-row-theme="cardodger"] .project-title {
+  letter-spacing: 2px;
+}
+
+/* The Three Dolls: the same near-black and blood red as its popup */
+.portfolio .project-row[data-row-theme="threedolls"] {
+  --row-bg:
+    radial-gradient(circle at 0% 12%, rgba(126, 0, 0, 0.28), transparent 22rem),
+    radial-gradient(circle at 100% 100%, rgba(119, 77, 22, 0.12), transparent 20rem),
+    linear-gradient(145deg, #080000 0%, #170202 54%, #030000 100%);
+  --row-text: #e2cfc8;
+  --row-muted: #bfaaa2;
+  --row-heading: #d42a2a;
+  --row-accent: #c91d1d;
+  --row-on-accent: #fff1ed;
+  --row-tag-bg: rgba(201, 29, 29, 0.12);
+  --row-tag-border: rgba(201, 29, 29, 0.5);
+  --row-tag-text: #ff5a5a;
+  --row-btn-border: rgba(226, 207, 200, 0.3);
+  --row-media-shadow: 0 0 0 1px rgba(149, 20, 20, 0.6), 0 0 46px rgba(120, 0, 0, 0.35);
+  --row-title-font: "Creepster", cursive;
+  --row-title-weight: 400;
+  --row-title-size: 46px;
+  --row-title-glow: 0 0 18px rgba(200, 0, 0, 0.45);
+}
+
+/* Tower Trouble: starry wizard night, medieval title */
+.portfolio .project-row[data-row-theme="towertrouble"] {
+  --row-bg:
+    radial-gradient(1.5px 1.5px at 12% 18%, rgba(255, 255, 255, 0.8), transparent),
+    radial-gradient(1px 1px at 34% 72%, rgba(255, 255, 255, 0.7), transparent),
+    radial-gradient(1.5px 1.5px at 58% 12%, rgba(255, 255, 255, 0.7), transparent),
+    radial-gradient(1px 1px at 81% 40%, rgba(255, 255, 255, 0.8), transparent),
+    radial-gradient(1.5px 1.5px at 92% 86%, rgba(255, 255, 255, 0.6), transparent),
+    radial-gradient(1px 1px at 46% 44%, rgba(255, 255, 255, 0.6), transparent),
+    radial-gradient(ellipse at 85% 0%, rgba(111, 182, 255, 0.2), transparent 55%),
+    linear-gradient(170deg, #2a1f5c, #15102f);
+  --row-text: #e6e2f7;
+  --row-muted: #bdb6dc;
+  --row-heading: #ffffff;
+  --row-accent: #6fb6ff;
+  --row-on-accent: #15102f;
+  --row-tag-bg: rgba(111, 182, 255, 0.12);
+  --row-tag-border: rgba(111, 182, 255, 0.45);
+  --row-tag-text: #a9d3ff;
+  --row-btn-border: rgba(230, 226, 247, 0.35);
+  --row-media-shadow: 0 0 0 2px rgba(214, 72, 72, 0.5), 0 18px 40px rgba(0, 0, 0, 0.45);
+  --row-title-font: "MedievalSharp", serif;
+  --row-title-weight: 400;
+  --row-title-size: 40px;
+  --row-title-glow: 2px 2px 0 #c84040;
+}
+
+/* Laundry Planner: clean light app card with a faint calendar grid */
+.portfolio .project-row[data-row-theme="laundry"] {
+  --row-bg:
+    linear-gradient(rgba(26, 115, 232, 0.06) 1px, transparent 1px) 0 0 / 100% 30px,
+    linear-gradient(90deg, rgba(26, 115, 232, 0.06) 1px, transparent 1px) 0 0 / 60px 100%,
+    #ffffff;
+  --row-text: #2d3440;
+  --row-muted: #545d6b;
+  --row-heading: #1a73e8;
+  --row-accent: #1a73e8;
+  --row-on-accent: #ffffff;
+  --row-tag-bg: rgba(26, 115, 232, 0.08);
+  --row-tag-border: rgba(26, 115, 232, 0.3);
+  --row-tag-text: #1557b0;
+  --row-btn-border: rgba(45, 52, 64, 0.2);
+  --row-media-shadow: 0 0 0 1px rgba(26, 115, 232, 0.2), 0 14px 30px rgba(26, 115, 232, 0.15);
+  --row-title-font: "Poppins", sans-serif;
+  --row-title-size: 32px;
+}
+
+.portfolio .project-row[data-row-theme="laundry"] {
+  border: 1px solid rgba(26, 115, 232, 0.15);
+  box-shadow: 0 14px 34px rgba(5, 13, 24, 0.08);
+}
+
+/* Space Combat Arena: deep space starfield, cyan sci-fi title */
+.portfolio .project-row[data-row-theme="sca"] {
+  --row-bg:
+    radial-gradient(1.5px 1.5px at 8% 30%, rgba(255, 255, 255, 0.85), transparent),
+    radial-gradient(1px 1px at 22% 80%, rgba(255, 255, 255, 0.7), transparent),
+    radial-gradient(1px 1px at 40% 15%, rgba(255, 255, 255, 0.7), transparent),
+    radial-gradient(1.5px 1.5px at 63% 62%, rgba(255, 255, 255, 0.6), transparent),
+    radial-gradient(1px 1px at 77% 22%, rgba(255, 255, 255, 0.8), transparent),
+    radial-gradient(1.5px 1.5px at 94% 74%, rgba(255, 255, 255, 0.7), transparent),
+    radial-gradient(ellipse at 10% 100%, rgba(77, 216, 255, 0.16), transparent 50%),
+    linear-gradient(170deg, #0d1330, #05081a);
+  --row-text: #dfe7f7;
+  --row-muted: #aab6d1;
+  --row-heading: #4dd8ff;
+  --row-accent: #4dd8ff;
+  --row-on-accent: #05081a;
+  --row-tag-bg: rgba(77, 216, 255, 0.1);
+  --row-tag-border: rgba(77, 216, 255, 0.4);
+  --row-tag-text: #8ee6ff;
+  --row-btn-border: rgba(223, 231, 247, 0.3);
+  --row-media-shadow: 0 0 0 1px rgba(77, 216, 255, 0.35), 0 0 40px rgba(77, 216, 255, 0.18);
+  --row-title-font: "Audiowide", sans-serif;
+  --row-title-weight: 400;
+  --row-title-size: 30px;
+  --row-title-glow: 0 0 16px rgba(77, 216, 255, 0.45);
+}
+
+@media (max-width: 991px) {
+  .portfolio .project-row[data-row-theme] {
+    margin: 20px 0;
+    padding: 28px 22px;
+    border-radius: 18px;
+  }
+
+  .portfolio .project-row[data-row-theme="tron"] {
+    --row-title-size: 24px;
+  }
+
+  .portfolio .project-row[data-row-theme="strikemania"] {
+    --row-title-size: 26px;
+  }
+
+  .portfolio .project-row[data-row-theme="shiver"] {
+    --row-title-size: 36px;
+  }
+
+  .portfolio .project-row[data-row-theme="colorcube"],
+  .portfolio .project-row[data-row-theme="towertrouble"] {
+    --row-title-size: 32px;
+  }
+
+  .portfolio .project-row[data-row-theme="cardodger"],
+  .portfolio .project-row[data-row-theme="threedolls"] {
+    --row-title-size: 38px;
+  }
+
+  .portfolio .project-row[data-row-theme="pyroclast"] {
+    --row-title-size: 28px;
+  }
+
+  .portfolio .project-row[data-row-theme="sca"],
+  .portfolio .project-row[data-row-theme="laundry"] {
+    --row-title-size: 24px;
+  }
+}
+
 .portfolio-modal {
   --portfolio-modal-content-background: #ffffff;
   --portfolio-modal-content-border: 0;
