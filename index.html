@@ -55,7 +55,6 @@
 
     <nav id="navmenu" class="navmenu">
       <ul>
-        <li><a href="#hero"><i class="bi bi-person navicon"></i>About</a></li>
         <li><a href="#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
         <li><a href="/assets/Alexander_Terentyev_CV.pdf"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
       </ul>
@@ -65,328 +64,299 @@
 
   <main class="main">
 
-    <!-- Hero Section -->
-    <section id="hero" class="hero section dark-background">
-
-      <img src="assets/img/projects_bg_2026.jpg" alt="" data-aos="fade-in" class="" data-preloader-critical>
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <h2>Alex Terentyev</h2>
-        <p><span class="typed"
-            data-typed-items="Game Developer, C++, C#, Unity, Unreal Engine, OpenGL, DirectX"></span><span
-            class="typed-cursor typed-cursor--blink" aria-hidden="true"></span><span
-            class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
-      </div>
-
-    </section><!-- /Hero Section -->
-
-
     <!-- Portfolio Section -->
     <section id="portfolio" class="portfolio section light-background">
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>Portfolio</h2>
-        <p>Commercial games I've worked on, plus personal and team projects. Use the filters to narrow by language, engine
-          or type.</p>
+        <p>Commercial games I've worked on, plus personal and team projects.</p>
       </div><!-- End Section Title -->
-
-      <!-- ITEMS NEED TO BE DIMENSION OF 1024x768 for better aligning -->
 
       <div class="container">
 
-        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+        <div class="project-list">
 
-          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
-            <li data-filter="*" class="filter-active">All</li>
-            <li data-filter=".filter-cpp">C++</li>
-            <li data-filter=".filter-csharp">C#</li>
-            <li data-filter=".filter-Unity">Unity</li>
-            <li data-filter=".filter-Unreal">Unreal Engine</li>
-            <li data-filter=".filter-team">Team projects</li>
-            <li data-filter=".filter-tools">Tools</li>
-          </ul><!-- End Portfolio Filters -->
-
-          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-cpp">
-              <div class="portfolio-content h-100">
-                <video class="img-fluid portfolio-card-video" muted loop playsinline preload="none"
-                  poster="assets/img/portfolio/posters/CoopDemo.jpg"
-                  data-video-src="assets/img/portfolio/CoopDemo.mp4" aria-label="Tron BattleTanks gameplay"></video>
-                <div class="portfolio-info">
-                  <h4>Tron BattleTanks</h4>
-                  <p>SDL game to learn game engine programming and game programming patterns</p>
-                  <a href="assets/img/portfolio/CoopDemo.mp4" data-type="video"
-                    title="Tron BattleTanks - SDL game to learn game engine programming and game programming patterns."
-                    data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <a href="https://github.com/BeHaVeZ/FMLEngine-Tron_BattleTanks" title="More Details"
-                    class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-                <ul class="portfolio-contributions d-none">
-                  <li>Built an SDL2 scene system, hierarchical GameObject model, and reusable component base class.</li>
-                  <li>Created a prefab registry to spawn predefined tank setups with textures, health, collision, and child turrets.</li>
-                  <li>Implemented keyboard and XInput gamepad controls using command pattern actions such as movement and turret rotation.</li>
-                  <li>Added SDL2 rendering, sprite texture components, custom text/UI components, and FPS/title display support.</li>
-                  <li>Integrated audio playback through a service locator based audio system with commands for behavior such as muting.</li>
-                </ul>
+          <article class="project-row portfolio-item" data-aos="fade-up">
+            <div class="project-media" role="button" tabindex="0" aria-label="Watch Tron BattleTanks preview">
+              <video class="portfolio-card-video" muted loop playsinline preload="none"
+                poster="assets/img/portfolio/posters/CoopDemo.jpg"
+                data-video-src="assets/img/portfolio/CoopDemo.mp4" aria-label="Tron BattleTanks gameplay"></video>
+              <span class="project-play" aria-hidden="true"><i class="bi bi-play-fill"></i></span>
+            </div>
+            <div class="project-text">
+              <h3 class="project-title">Tron BattleTanks</h3>
+              <p class="project-summary">SDL game to learn game engine programming and game programming patterns</p>
+              <ul class="project-tags"><li>C++</li><li>SDL2</li><li>Solo</li></ul>
+              <ul class="portfolio-contributions">
+                <li>Built an SDL2 scene system, hierarchical GameObject model, and reusable component base class.</li>
+                <li>Created a prefab registry to spawn predefined tank setups with textures, health, collision, and child turrets.</li>
+                <li>Implemented keyboard and XInput gamepad controls using command pattern actions such as movement and turret rotation.</li>
+                <li>Added SDL2 rendering, sprite texture components, custom text/UI components, and FPS/title display support.</li>
+                <li>Integrated audio playback through a service locator based audio system with commands for behavior such as muting.</li>
+              </ul>
+              <div class="project-links">
+                <button type="button" class="project-btn project-btn-primary project-watch"><i class="bi bi-play-fill"></i> Watch</button>
+                <a href="https://github.com/BeHaVeZ/FMLEngine-Tron_BattleTanks" class="project-btn details-link" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
               </div>
-            </div><!-- End Portfolio Item -->
+              <a class="preview-link d-none" href="assets/img/portfolio/CoopDemo.mp4" data-type="video" title="Tron BattleTanks - SDL game to learn game engine programming and game programming patterns." tabindex="-1" aria-hidden="true"></a>
+            </div>
+          </article><!-- End Tron BattleTanks -->
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-csharp filter-Unity filter-team">
-              <div class="portfolio-content h-100">
-                <video class="img-fluid portfolio-card-video" muted loop playsinline preload="none"
-                  poster="assets/img/portfolio/posters/Color_A_Cube_1024x768.jpg"
-                  data-video-src="assets/img/portfolio/Color_A_Cube_1024x768.mp4" aria-label="Color-A-Cube gameplay"></video>
-                <div class="portfolio-info">
-                  <h4>Color-A-Cube</h4>
-                  <p>A 3D color-by-number game where you color a 3D model made out of voxels</p>
-                  <a href="assets/img/portfolio/Color_A_Cube_1024x768.mp4" data-type="video"
-                     title="Color a Cube - A 3D color-by-number game where you color a 3D model made out of voxels."
-                     data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i
-                          class="bi bi-zoom-in"></i></a>
-                  <a href="https://store.steampowered.com/app/3366710/ColorACube/" title="More Details" class="details-link"><i
-                          class="bi bi-link-45deg"></i></a>
-                </div>
-                <ul class="portfolio-contributions d-none">
-                  <li>Contributed to the release of Color a Cube, supporting development, testing, porting, and platform specific improvements.</li>
-                  <li>Built a reusable achievement system supporting multiple projects and platforms, including Steam, Meta and Pico.</li>
-                  <li>Implemented gameplay features such as painting with a brush, painting with hand-tracking, replay-feature to
-                    rewatch how the model was painted.</li>
-                  <li>Worked with Sentry to track, analyze, and help resolve crashes and technical issues in production.</li>
-                </ul>
+          <article class="project-row portfolio-item" data-aos="fade-up">
+            <div class="project-media" role="button" tabindex="0" aria-label="Watch Color-A-Cube preview">
+              <video class="portfolio-card-video" muted loop playsinline preload="none"
+                poster="assets/img/portfolio/posters/Color_A_Cube_1024x768.jpg"
+                data-video-src="assets/img/portfolio/Color_A_Cube_1024x768.mp4" aria-label="Color-A-Cube gameplay"></video>
+              <span class="project-play" aria-hidden="true"><i class="bi bi-play-fill"></i></span>
+            </div>
+            <div class="project-text">
+              <h3 class="project-title">Color-A-Cube</h3>
+              <p class="project-summary">A 3D color-by-number game where you color a 3D model made out of voxels</p>
+              <ul class="project-tags"><li>Unity</li><li>C#</li><li>VR</li><li>AlterEyes</li></ul>
+              <ul class="portfolio-contributions">
+                <li>Contributed to the release of Color a Cube, supporting development, testing, porting, and platform specific improvements.</li>
+                <li>Built a reusable achievement system supporting multiple projects and platforms, including Steam, Meta and Pico.</li>
+                <li>Implemented gameplay features such as painting with a brush, painting with hand-tracking, replay-feature to rewatch how the model was painted.</li>
+                <li>Worked with Sentry to track, analyze, and help resolve crashes and technical issues in production.</li>
+              </ul>
+              <div class="project-links">
+                <button type="button" class="project-btn project-btn-primary project-watch"><i class="bi bi-play-fill"></i> Watch</button>
+                <a href="https://store.steampowered.com/app/3366710/ColorACube/" class="project-btn details-link" target="_blank" rel="noopener"><i class="bi bi-steam"></i> Steam page</a>
               </div>
-            </div><!-- End Portfolio Item -->
+              <a class="preview-link d-none" href="assets/img/portfolio/Color_A_Cube_1024x768.mp4" data-type="video" title="Color a Cube - A 3D color-by-number game where you color a 3D model made out of voxels." tabindex="-1" aria-hidden="true"></a>
+            </div>
+          </article><!-- End Color-A-Cube -->
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-csharp filter-Unity filter-team">
-              <div class="portfolio-content h-100">
-                <video class="img-fluid portfolio-card-video" muted loop playsinline preload="none"
-                  poster="assets/img/portfolio/posters/StrikeMania_1024x768.jpg"
-                  data-video-src="assets/img/portfolio/StrikeMania_1024x768.mp4" aria-label="StrikeMania gameplay"></video>
-                <div class="portfolio-info">
-                  <h4>StrikeMania</h4>
-                  <p>A retro arcade time-attack game where you are the missile and every previous missile replays alongside you</p>
-                  <a href="assets/img/portfolio/StrikeMania_1024x768.mp4" data-type="video"
-                    title="StrikeMania - A retro arcade time-attack game where you are the missile and every previous missile replays alongside you."
-                    data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <a href="https://store.steampowered.com/app/5251980/Strikemania/" title="More Details"
-                    class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-                <ul class="portfolio-contributions d-none">
-                  <li>Profiled the game and cut per-frame cost: pooled missiles, explosion VFX and blast rings, trimmed per-frame allocations, cached FMOD parameters and made renderers skip unchanged state.</li>
-                  <li>Built an editor benchmark that replays a stress session through live and watch modes at 4K and 1080p and reports GC and frame-spike stats, so every optimisation was measured.</li>
-                  <li>Lightened the particle budget: fewer trail particles, no spark trail collision, no trail particles on ghost missiles and lighter ghost death effects.</li>
-                  <li>Designed and shipped the display settings: Performance, Balanced and Quality presets layered over anti-aliasing, bloom and scanline toggles, with a derived Custom preset.</li>
-                  <li>Added resolution and window mode options, fitted the camera and UI to non-16:9 aspect ratios, and a Performance URP quality level without MSAA and scanlines.</li>
-                  <li>Added integrated GPU detection so Intel and AMD APU laptops default to Balanced, which keeps the CRT look and drops the extra MSAA resolve that anti-aliasing plus scanlines forced.</li>
-                </ul>
+          <article class="project-row portfolio-item" data-aos="fade-up">
+            <div class="project-media" role="button" tabindex="0" aria-label="Watch StrikeMania preview">
+              <video class="portfolio-card-video" muted loop playsinline preload="none"
+                poster="assets/img/portfolio/posters/StrikeMania_1024x768.jpg"
+                data-video-src="assets/img/portfolio/StrikeMania_1024x768.mp4" aria-label="StrikeMania gameplay"></video>
+              <span class="project-play" aria-hidden="true"><i class="bi bi-play-fill"></i></span>
+            </div>
+            <div class="project-text">
+              <h3 class="project-title">StrikeMania</h3>
+              <p class="project-summary">A retro arcade time-attack game where you are the missile and every previous missile replays alongside you</p>
+              <ul class="project-tags"><li>Unity</li><li>C#</li><li>AlterEyes</li></ul>
+              <ul class="portfolio-contributions">
+                <li>Profiled the game and cut per-frame cost: pooled missiles, explosion VFX and blast rings, trimmed per-frame allocations, cached FMOD parameters and made renderers skip unchanged state.</li>
+                <li>Built an editor benchmark that replays a stress session through live and watch modes at 4K and 1080p and reports GC and frame-spike stats, so every optimisation was measured.</li>
+                <li>Lightened the particle budget: fewer trail particles, no spark trail collision, no trail particles on ghost missiles and lighter ghost death effects.</li>
+                <li>Designed and shipped the display settings: Performance, Balanced and Quality presets layered over anti-aliasing, bloom and scanline toggles, with a derived Custom preset.</li>
+                <li>Added resolution and window mode options, fitted the camera and UI to non-16:9 aspect ratios, and a Performance URP quality level without MSAA and scanlines.</li>
+                <li>Added integrated GPU detection so Intel and AMD APU laptops default to Balanced, which keeps the CRT look and drops the extra MSAA resolve that anti-aliasing plus scanlines forced.</li>
+              </ul>
+              <div class="project-links">
+                <button type="button" class="project-btn project-btn-primary project-watch"><i class="bi bi-play-fill"></i> Watch</button>
+                <a href="https://store.steampowered.com/app/5251980/Strikemania/" class="project-btn details-link" target="_blank" rel="noopener"><i class="bi bi-steam"></i> Steam page</a>
               </div>
-            </div><!-- End Portfolio Item -->
+              <a class="preview-link d-none" href="assets/img/portfolio/StrikeMania_1024x768.mp4" data-type="video" title="StrikeMania - A retro arcade time-attack game where you are the missile and every previous missile replays alongside you." tabindex="-1" aria-hidden="true"></a>
+            </div>
+          </article><!-- End StrikeMania -->
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-cpp">
-              <div class="portfolio-content h-100">
-                <video class="img-fluid portfolio-card-video" muted loop playsinline preload="none"
-                  poster="assets/img/portfolio/posters/Pyroclast_1024x768.jpg"
-                  data-video-src="assets/img/portfolio/Pyroclast_1024x768.mp4" aria-label="Pyroclast explosions and smoke"></video>
-                <div class="portfolio-info">
-                  <h4>Pyroclast</h4>
-                  <p>A real-time explosion and smoke simulation that runs on the GPU, with its own Direct3D 12 and Vulkan renderer</p>
-                  <a href="assets/img/portfolio/Pyroclast_1024x768.mp4" data-type="video"
-                    title="Pyroclast - A real-time explosion and smoke simulation that runs on the GPU, with its own Direct3D 12 and Vulkan renderer."
-                    data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <a href="https://github.com/BeHaVeZ/Pyroclast" title="More Details"
-                    class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-                <ul class="portfolio-contributions d-none">
-                  <li>Built a renderer with Direct3D 12 and Vulkan backends behind one small API, deterministic on both.</li>
-                  <li>Simulated every particle on the GPU in HLSL compute shaders, with GPU-side compaction and indirect drawing.</li>
-                  <li>Modelled lingering smoke that rises, spreads and drifts with the wind, blast waves and condensation domes.</li>
-                  <li>Added a helicopter and a jet whose rotor downwash and wake move the smoke and raise dust.</li>
-                  <li>Kept every change measurable with scripted scenarios, exact image baselines and interleaved A/B benchmarks.</li>
-                  <li>Released a playable Windows build (v1.0.0) on GitHub.</li>
-                </ul>
+          <article class="project-row portfolio-item" data-aos="fade-up">
+            <div class="project-media" role="button" tabindex="0" aria-label="Watch Pyroclast preview">
+              <video class="portfolio-card-video" muted loop playsinline preload="none"
+                poster="assets/img/portfolio/posters/Pyroclast_1024x768.jpg"
+                data-video-src="assets/img/portfolio/Pyroclast_1024x768.mp4" aria-label="Pyroclast explosions and smoke"></video>
+              <span class="project-play" aria-hidden="true"><i class="bi bi-play-fill"></i></span>
+            </div>
+            <div class="project-text">
+              <h3 class="project-title">Pyroclast</h3>
+              <p class="project-summary">A real-time explosion and smoke simulation that runs on the GPU, with its own Direct3D 12 and Vulkan renderer</p>
+              <ul class="project-tags"><li>C++20</li><li>Direct3D 12</li><li>Vulkan</li><li>Solo</li></ul>
+              <ul class="portfolio-contributions">
+                <li>Built a renderer with Direct3D 12 and Vulkan backends behind one small API, deterministic on both.</li>
+                <li>Simulated every particle on the GPU in HLSL compute shaders, with GPU-side compaction and indirect drawing.</li>
+                <li>Modelled lingering smoke that rises, spreads and drifts with the wind, blast waves and condensation domes.</li>
+                <li>Added a helicopter and a jet whose rotor downwash and wake move the smoke and raise dust.</li>
+                <li>Kept every change measurable with scripted scenarios, exact image baselines and interleaved A/B benchmarks.</li>
+                <li>Released a playable Windows build (v1.0.0) on GitHub.</li>
+              </ul>
+              <div class="project-links">
+                <button type="button" class="project-btn project-btn-primary project-watch"><i class="bi bi-play-fill"></i> Watch</button>
+                <a href="https://github.com/BeHaVeZ/Pyroclast" class="project-btn details-link" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
               </div>
-            </div><!-- End Portfolio Item -->
+              <a class="preview-link d-none" href="assets/img/portfolio/Pyroclast_1024x768.mp4" data-type="video" title="Pyroclast - A real-time explosion and smoke simulation that runs on the GPU, with its own Direct3D 12 and Vulkan renderer." tabindex="-1" aria-hidden="true"></a>
+            </div>
+          </article><!-- End Pyroclast -->
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-csharp filter-Unity">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/CarDodger_Thumbnail_1024x768.png" class="img-fluid"
-                  alt="Car Dodger gameplay" loading="lazy">
-                <div class="portfolio-info">
-                  <h4>Car Dodger</h4>
-                  <p>
-                    A fast-paced mobile arcade game where the player dodges traffic, survives as long as possible,
-                    and competes for a high score.
-                  </p>
-                  <a href="assets/img/portfolio/Car_Dodger_415x827.mp4" data-type="video"
-                     title="Car Dodger - A fast-paced mobile arcade game where the player dodges traffic, survives as long as possible, and competes for a high score."
-                     data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i
-                          class="bi bi-zoom-in"></i></a>
-                  <a href="projects/CarDodger.html" title="Detailed page" class="details-link" data-detail-page="true"><i
-                          class="bi bi-link-45deg"></i></a>
-                </div>
-                <ul class="portfolio-contributions d-none">
-                  <li>Developed a complete mobile gameplay loop from start to game over</li>
-                  <li>Implemented lane-based vehicle spawning with object pooling for better performance</li>
-                  <li>Created dynamic difficulty progression to increase speed, score gain, and spawn pressure over time</li>
-                  <li>Built score tracking, UI feedback, particle effects, and game-state management systems</li>
-                  <li>Designed the project with mobile release requirements in mind by using the frame debugger for draw calls and the profiler</li>
-                </ul>
+          <article class="project-row portfolio-item" data-aos="fade-up">
+            <div class="project-media" role="button" tabindex="0" aria-label="Watch Car Dodger preview">
+              <img src="assets/img/portfolio/CarDodger_Thumbnail_1024x768.png" alt="Car Dodger gameplay" loading="lazy">
+              <span class="project-play" aria-hidden="true"><i class="bi bi-play-fill"></i></span>
+            </div>
+            <div class="project-text">
+              <h3 class="project-title">Car Dodger</h3>
+              <p class="project-summary">A fast-paced mobile arcade game where the player dodges traffic, survives as long as possible, and competes for a high score.</p>
+              <ul class="project-tags"><li>Unity</li><li>C#</li><li>Mobile</li></ul>
+              <ul class="portfolio-contributions">
+                <li>Developed a complete mobile gameplay loop from start to game over</li>
+                <li>Implemented lane-based vehicle spawning with object pooling for better performance</li>
+                <li>Created dynamic difficulty progression to increase speed, score gain, and spawn pressure over time</li>
+                <li>Built score tracking, UI feedback, particle effects, and game-state management systems</li>
+                <li>Designed the project with mobile release requirements in mind by using the frame debugger for draw calls and the profiler</li>
+              </ul>
+              <div class="project-links">
+                <button type="button" class="project-btn project-btn-primary project-watch"><i class="bi bi-play-fill"></i> Watch</button>
+                <a href="projects/CarDodger.html" class="project-btn details-link" data-detail-page="true"><i class="bi bi-file-text"></i> Detailed page</a>
               </div>
-            </div><!-- End Portfolio Item -->
+              <a class="preview-link d-none" href="assets/img/portfolio/Car_Dodger_415x827.mp4" data-type="video" title="Car Dodger - A fast-paced mobile arcade game where the player dodges traffic, survives as long as possible, and competes for a high score." tabindex="-1" aria-hidden="true"></a>
+            </div>
+          </article><!-- End Car Dodger -->
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-team filter-csharp filter-Unity">
-              <div class="portfolio-content h-100" data-modal-theme="the-three-dolls">
-                <video class="img-fluid portfolio-card-video" muted loop playsinline preload="none"
-                  poster="assets/img/portfolio/posters/TheThreeDolls_1024x768.jpg"
-                  data-video-src="assets/img/portfolio/TheThreeDolls_1024x768.mp4" aria-label="The Three Dolls gameplay"></video>
-                <div class="portfolio-info">
-                  <h4>The Three Dolls</h4>
-                  <p>A horror game made for one of the biggest horror jams of the year which got placed in the top 10 in
-                    the horror category!</p>
-                  <a href="assets/img/portfolio/TheThreeDolls_1024x768.mp4" data-type="video"
-                     title="The Three Dolls - A horror game made for one of the biggest horror jams of the year which got placed in the top 10 in the horror category!"
-                     data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i
-                          class="bi bi-zoom-in"></i></a>
-                  <a href="https://itch.io/jam/scream-jam-2025/rate/3964463" title="More Details"
-                     class="details-link"><i class="bi bi-link-45deg"></i></a>
-                  <a href="projects/TheThreeDolls.html" class="detail-page-link d-none">Detailed page</a>
-                </div>
-                <ul class="portfolio-contributions d-none">
-                  <li>Designed the flow of the game-loop with lore for each of the dolls.</li>
-                  <li>Implemented the AI logic for the green and blue doll in the game.</li>
-                  <li>Combined gameplay for the lamp with the green and blue doll.</li>
-                  <li>Initial setup for the project with version control for other team-members.</li>
-                </ul>
+          <article class="project-row portfolio-item" data-modal-theme="the-three-dolls" data-aos="fade-up">
+            <div class="project-media" role="button" tabindex="0" aria-label="Watch The Three Dolls preview">
+              <video class="portfolio-card-video" muted loop playsinline preload="none"
+                poster="assets/img/portfolio/posters/TheThreeDolls_1024x768.jpg"
+                data-video-src="assets/img/portfolio/TheThreeDolls_1024x768.mp4" aria-label="The Three Dolls gameplay"></video>
+              <span class="project-play" aria-hidden="true"><i class="bi bi-play-fill"></i></span>
+            </div>
+            <div class="project-text">
+              <h3 class="project-title">The Three Dolls</h3>
+              <p class="project-summary">A horror game made for one of the biggest horror jams of the year which got placed in the top 10 in the horror category!</p>
+              <ul class="project-tags"><li>Unity</li><li>C#</li><li>Game jam</li><li>Team</li></ul>
+              <ul class="portfolio-contributions">
+                <li>Designed the flow of the game-loop with lore for each of the dolls.</li>
+                <li>Implemented the AI logic for the green and blue doll in the game.</li>
+                <li>Combined gameplay for the lamp with the green and blue doll.</li>
+                <li>Initial setup for the project with version control for other team-members.</li>
+              </ul>
+              <div class="project-links">
+                <button type="button" class="project-btn project-btn-primary project-watch"><i class="bi bi-play-fill"></i> Watch</button>
+                <a href="https://itch.io/jam/scream-jam-2025/rate/3964463" class="project-btn details-link" target="_blank" rel="noopener"><i class="bi bi-controller"></i> itch.io</a>
+                <a href="projects/TheThreeDolls.html" class="project-btn detail-page-link"><i class="bi bi-file-text"></i> Detailed page</a>
               </div>
-            </div><!-- End Portfolio Item -->
+              <a class="preview-link d-none" href="assets/img/portfolio/TheThreeDolls_1024x768.mp4" data-type="video" title="The Three Dolls - A horror game made for one of the biggest horror jams of the year which got placed in the top 10 in the horror category!" tabindex="-1" aria-hidden="true"></a>
+            </div>
+          </article><!-- End The Three Dolls -->
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-csharp filter-Unity filter-team">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/STT_logo_1024x768.png" class="img-fluid"
-                  alt="Shiver Thy Timbers" loading="lazy">
-                <div class="portfolio-info">
-                  <h4>Shiver Thy Timbers</h4>
-                  <p>Group project made during the first semester of the last year</p>
-                  <a href="assets/img/portfolio/STT_logo_1024x768.png"
-                     title="Shiver Thy Timbers - Group project made during the first semester of the last year."
-                     data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i
-                          class="bi bi-zoom-in"></i></a>
-                  <a href="https://wakolat.itch.io/shiver-thy-timbers" title="More Details" class="details-link"><i
-                          class="bi bi-link-45deg"></i></a>
-                </div>
-                <ul class="portfolio-contributions d-none">
-                  <li>Built AI behaviors using a self created behavior tree framework (Unity), enabling modular pirate behavior authoring and debugging.</li>
-                  <li>Integrated navigation and state-driven decision making for NPCs to support common and special pirate roles
-                    (e.g., work/rest/wander behaviors) and reactive behaviors when threatened.</li>
-                  <li>Collaborated in a team setting with iterative development practices and clear task ownership.</li>
-                </ul>
+          <article class="project-row portfolio-item" data-aos="fade-up">
+            <div class="project-media" role="button" tabindex="0" aria-label="View Shiver Thy Timbers image">
+              <img src="assets/img/portfolio/STT_logo_1024x768.png" alt="Shiver Thy Timbers" loading="lazy">
+              <span class="project-play" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
+            </div>
+            <div class="project-text">
+              <h3 class="project-title">Shiver Thy Timbers</h3>
+              <p class="project-summary">Group project made during the first semester of the last year</p>
+              <ul class="project-tags"><li>Unity</li><li>C#</li><li>Team</li></ul>
+              <ul class="portfolio-contributions">
+                <li>Built AI behaviors using a self created behavior tree framework (Unity), enabling modular pirate behavior authoring and debugging.</li>
+                <li>Integrated navigation and state-driven decision making for NPCs to support common and special pirate roles (e.g., work/rest/wander behaviors) and reactive behaviors when threatened.</li>
+                <li>Collaborated in a team setting with iterative development practices and clear task ownership.</li>
+              </ul>
+              <div class="project-links">
+                <button type="button" class="project-btn project-btn-primary project-watch"><i class="bi bi-image"></i> View</button>
+                <a href="https://wakolat.itch.io/shiver-thy-timbers" class="project-btn details-link" target="_blank" rel="noopener"><i class="bi bi-controller"></i> itch.io</a>
               </div>
-            </div><!-- End Portfolio Item -->
+              <a class="preview-link d-none" href="assets/img/portfolio/STT_logo_1024x768.png" title="Shiver Thy Timbers - Group project made during the first semester of the last year." tabindex="-1" aria-hidden="true"></a>
+            </div>
+          </article><!-- End Shiver Thy Timbers -->
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-cpp filter-Unreal filter-team">
-              <div class="portfolio-content h-100">
-                <video class="img-fluid portfolio-card-video" muted loop playsinline preload="none"
-                  poster="assets/img/portfolio/posters/TowerTrouble_1024x768.jpg"
-                  data-video-src="assets/img/portfolio/TowerTrouble_1024x768.mp4" aria-label="Tower Trouble gameplay"></video>
-                <div class="portfolio-info">
-                  <h4>Tower Trouble</h4>
-                  <p>Game project made during the second semester of 2nd year</p>
-                  <a href="assets/img/portfolio/TowerTrouble_1024x768.mp4" data-type="video"
-                     title="Tower Trouble - Game project made during the second semester of 2nd year."
-                     data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i
-                          class="bi bi-zoom-in"></i></a>
-                  <a href="https://sugarfoxxy.itch.io/towertrouble" title="More Details" class="details-link"><i
-                          class="bi bi-link-45deg"></i></a>
-                </div>
+          <article class="project-row portfolio-item" data-aos="fade-up">
+            <div class="project-media" role="button" tabindex="0" aria-label="Watch Tower Trouble preview">
+              <video class="portfolio-card-video" muted loop playsinline preload="none"
+                poster="assets/img/portfolio/posters/TowerTrouble_1024x768.jpg"
+                data-video-src="assets/img/portfolio/TowerTrouble_1024x768.mp4" aria-label="Tower Trouble gameplay"></video>
+              <span class="project-play" aria-hidden="true"><i class="bi bi-play-fill"></i></span>
+            </div>
+            <div class="project-text">
+              <h3 class="project-title">Tower Trouble</h3>
+              <p class="project-summary">Game project made during the second semester of 2nd year</p>
+              <ul class="project-tags"><li>Unreal Engine</li><li>C++</li><li>Team</li></ul>
+              <div class="project-links">
+                <button type="button" class="project-btn project-btn-primary project-watch"><i class="bi bi-play-fill"></i> Watch</button>
+                <a href="https://sugarfoxxy.itch.io/towertrouble" class="project-btn details-link" target="_blank" rel="noopener"><i class="bi bi-controller"></i> itch.io</a>
               </div>
-            </div><!-- End Portfolio Item -->
+              <a class="preview-link d-none" href="assets/img/portfolio/TowerTrouble_1024x768.mp4" data-type="video" title="Tower Trouble - Game project made during the second semester of 2nd year." tabindex="-1" aria-hidden="true"></a>
+            </div>
+          </article><!-- End Tower Trouble -->
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-tools">
-              <div class="portfolio-content h-100">
-                <video class="img-fluid portfolio-card-video" muted loop playsinline preload="none"
-                  poster="assets/img/portfolio/posters/LaundryPlanner_1024x768.jpg"
-                  data-video-src="assets/img/portfolio/LaundryPlanner_1024x768.mp4" aria-label="Laundry Planner demonstration"></video>
-                <div class="portfolio-info">
-                  <h4>Laundry Planner</h4>
-                  <p>A weekly laundry booking app built with React + Supabase, used by my dormmates since December 2025. Try the live demo!</p>
-                  <a href="assets/img/portfolio/LaundryPlanner_1024x768.mp4" data-type="video"
-                     title="Laundry Planner - A weekly laundry booking app built with React + Supabase and used by my dormmates since December 2025 (2,600+ bookings). Reserve and cancel time slots, pick your room on an iOS-style scroll wheel, and try it yourself in the live demo."
-                     data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i
-                          class="bi bi-zoom-in"></i></a>
-                  <a href="projects/LaundryPlanner.html" title="Detailed page with live demo" class="details-link" data-detail-page="true"><i
-                          class="bi bi-link-45deg"></i></a>
-                </div>
-                <ul class="portfolio-contributions d-none">
-                  <li>Built the reservation and cancellation flow for weekly laundry time slots, with multi-select booking</li>
-                  <li>Designed an iOS-style scroll-wheel room picker on native scroll-snap, without a library</li>
-                  <li>Cleaned up 1,000+ inconsistent room entries in Postgres with a one-off SQL migration</li>
-                  <li>Created a separate demo build with fake in-browser data so visitors can try it safely</li>
-                  <li>Implemented dark mode and live highlighting for the current day and hour</li>
-                </ul>
+          <article class="project-row portfolio-item" data-aos="fade-up">
+            <div class="project-media" role="button" tabindex="0" aria-label="Watch Laundry Planner preview">
+              <video class="portfolio-card-video" muted loop playsinline preload="none"
+                poster="assets/img/portfolio/posters/LaundryPlanner_1024x768.jpg"
+                data-video-src="assets/img/portfolio/LaundryPlanner_1024x768.mp4" aria-label="Laundry Planner demonstration"></video>
+              <span class="project-play" aria-hidden="true"><i class="bi bi-play-fill"></i></span>
+            </div>
+            <div class="project-text">
+              <h3 class="project-title">Laundry Planner</h3>
+              <p class="project-summary">A weekly laundry booking app built with React + Supabase, used by my dormmates since December 2025. Try the live demo!</p>
+              <ul class="project-tags"><li>React</li><li>Supabase</li></ul>
+              <ul class="portfolio-contributions">
+                <li>Built the reservation and cancellation flow for weekly laundry time slots, with multi-select booking</li>
+                <li>Designed an iOS-style scroll-wheel room picker on native scroll-snap, without a library</li>
+                <li>Cleaned up 1,000+ inconsistent room entries in Postgres with a one-off SQL migration</li>
+                <li>Created a separate demo build with fake in-browser data so visitors can try it safely</li>
+                <li>Implemented dark mode and live highlighting for the current day and hour</li>
+              </ul>
+              <div class="project-links">
+                <button type="button" class="project-btn project-btn-primary project-watch"><i class="bi bi-play-fill"></i> Watch</button>
+                <a href="projects/LaundryPlanner.html" class="project-btn details-link" data-detail-page="true"><i class="bi bi-file-text"></i> Detailed page</a>
               </div>
-            </div><!-- End Portfolio Item -->
+              <a class="preview-link d-none" href="assets/img/portfolio/LaundryPlanner_1024x768.mp4" data-type="video" title="Laundry Planner - A weekly laundry booking app built with React + Supabase and used by my dormmates since December 2025 (2,600+ bookings). Reserve and cancel time slots, pick your room on an iOS-style scroll wheel, and try it yourself in the live demo." tabindex="-1" aria-hidden="true"></a>
+            </div>
+          </article><!-- End Laundry Planner -->
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-Unity filter-csharp">
-              <div class="portfolio-content h-100">
-                <video class="img-fluid portfolio-card-video" muted loop playsinline preload="none"
-                  poster="assets/img/portfolio/posters/GradWorkSpaceArena_1024x768.jpg"
-                  data-video-src="assets/img/portfolio/GradWorkSpaceArena_1024x768.mp4" aria-label="Space Combat Arena gameplay"></video>
-                <div class="portfolio-info">
-                  <h4>Space Combat Arena (SCA)</h4>
-                  <p>Dynamic Difficulty Adjustment (DDA) prototype</p>
-                  <a href="assets/img/portfolio/GradWorkSpaceArena_1024x768.mp4" data-type="video"
-                     title="Space Combat Arena - An interactive demo of my Dynamic Difficulty Adjustment (DDA) system. This project holds the build of the space combat arena game, crafted as part of my research project that explores the effectiveness and impact of DDA systems in video games."
-                     data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i
-                          class="bi bi-zoom-in"></i></a>
-                  <a href="https://github.com/BeHaVeZ/BeHaVeZ-DDA_GW2024-25/blob/main/GW2425_Terentyev_Alexander_NL_Paper.pdf" title="More Details"
-                     class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
+          <article class="project-row portfolio-item" data-aos="fade-up">
+            <div class="project-media" role="button" tabindex="0" aria-label="Watch Space Combat Arena (SCA) preview">
+              <video class="portfolio-card-video" muted loop playsinline preload="none"
+                poster="assets/img/portfolio/posters/GradWorkSpaceArena_1024x768.jpg"
+                data-video-src="assets/img/portfolio/GradWorkSpaceArena_1024x768.mp4" aria-label="Space Combat Arena gameplay"></video>
+              <span class="project-play" aria-hidden="true"><i class="bi bi-play-fill"></i></span>
+            </div>
+            <div class="project-text">
+              <h3 class="project-title">Space Combat Arena (SCA)</h3>
+              <p class="project-summary">Dynamic Difficulty Adjustment (DDA) prototype</p>
+              <ul class="project-tags"><li>Unity</li><li>C#</li><li>Research</li></ul>
+              <div class="project-links">
+                <button type="button" class="project-btn project-btn-primary project-watch"><i class="bi bi-play-fill"></i> Watch</button>
+                <a href="https://github.com/BeHaVeZ/BeHaVeZ-DDA_GW2024-25/blob/main/GW2425_Terentyev_Alexander_NL_Paper.pdf" class="project-btn details-link" target="_blank" rel="noopener"><i class="bi bi-file-earmark-text"></i> Paper (PDF)</a>
               </div>
-            </div><!-- End Portfolio Item -->
+              <a class="preview-link d-none" href="assets/img/portfolio/GradWorkSpaceArena_1024x768.mp4" data-type="video" title="Space Combat Arena - An interactive demo of my Dynamic Difficulty Adjustment (DDA) system. This project holds the build of the space combat arena game, crafted as part of my research project that explores the effectiveness and impact of DDA systems in video games." tabindex="-1" aria-hidden="true"></a>
+            </div>
+          </article><!-- End Space Combat Arena (SCA) -->
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-csharp filter-tools">
-              <div class="portfolio-content h-100">
-                <video class="img-fluid portfolio-card-video" muted loop playsinline preload="none"
-                  poster="assets/img/portfolio/posters/weatherAPP_logo_1024x768.jpg"
-                  data-video-src="assets/img/portfolio/weatherAPP_logo_1024x768.mp4" aria-label="AT Weather App demonstration"></video>
-                <div class="portfolio-info">
-                  <h4>AT Weather App</h4>
-                  <p>App created during Tool development course to deepen the knowledge of WPF and C#</p>
-                  <a href="assets/img/portfolio/weatherAPP_logo_1024x768.mp4" data-type="video"
-                    title="AT Weather App - App created during Tool development course to deepen the knowledge of WPF and C#."
-                    data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <a href="https://github.com/BeHaVeZ/ATWeatherApp" title="More Details" class="details-link"><i
-                      class="bi bi-link-45deg"></i></a>
-                </div>
+          <article class="project-row portfolio-item" data-aos="fade-up">
+            <div class="project-media" role="button" tabindex="0" aria-label="Watch AT Weather App preview">
+              <video class="portfolio-card-video" muted loop playsinline preload="none"
+                poster="assets/img/portfolio/posters/weatherAPP_logo_1024x768.jpg"
+                data-video-src="assets/img/portfolio/weatherAPP_logo_1024x768.mp4" aria-label="AT Weather App demonstration"></video>
+              <span class="project-play" aria-hidden="true"><i class="bi bi-play-fill"></i></span>
+            </div>
+            <div class="project-text">
+              <h3 class="project-title">AT Weather App</h3>
+              <p class="project-summary">App created during Tool development course to deepen the knowledge of WPF and C#</p>
+              <ul class="project-tags"><li>C#</li><li>WPF</li></ul>
+              <div class="project-links">
+                <button type="button" class="project-btn project-btn-primary project-watch"><i class="bi bi-play-fill"></i> Watch</button>
+                <a href="https://github.com/BeHaVeZ/ATWeatherApp" class="project-btn details-link" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
               </div>
-            </div><!-- End Portfolio Item -->
+              <a class="preview-link d-none" href="assets/img/portfolio/weatherAPP_logo_1024x768.mp4" data-type="video" title="AT Weather App - App created during Tool development course to deepen the knowledge of WPF and C#." tabindex="-1" aria-hidden="true"></a>
+            </div>
+          </article><!-- End AT Weather App -->
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-Unreal">
-              <div class="portfolio-content h-100">
-                <video class="img-fluid portfolio-card-video" muted loop playsinline preload="none"
-                  poster="assets/img/portfolio/posters/RoT-1024x768.jpg"
-                  data-video-src="assets/img/portfolio/RoT-1024x768.mp4" aria-label="Revenge of Thor gameplay"></video>
-                <div class="portfolio-info">
-                  <h4>Revenge of Thor</h4>
-                  <p>2D platformer made in unreal using PaperZD</p>
-                  <a href="assets/img/portfolio/RoT-1024x768.mp4" data-type="video"
-                     title="Revenge of Thor - 2D platformer made in unreal using Paper2D."
-                     data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i
-                          class="bi bi-zoom-in"></i></a>
-                  <a href="https://behavez.itch.io/revenge-of-thor" title="More Details" class="details-link"><i
-                          class="bi bi-link-45deg"></i></a>
-                </div>
+          <article class="project-row portfolio-item" data-aos="fade-up">
+            <div class="project-media" role="button" tabindex="0" aria-label="Watch Revenge of Thor preview">
+              <video class="portfolio-card-video" muted loop playsinline preload="none"
+                poster="assets/img/portfolio/posters/RoT-1024x768.jpg"
+                data-video-src="assets/img/portfolio/RoT-1024x768.mp4" aria-label="Revenge of Thor gameplay"></video>
+              <span class="project-play" aria-hidden="true"><i class="bi bi-play-fill"></i></span>
+            </div>
+            <div class="project-text">
+              <h3 class="project-title">Revenge of Thor</h3>
+              <p class="project-summary">2D platformer made in unreal using PaperZD</p>
+              <ul class="project-tags"><li>Unreal Engine</li><li>Paper2D</li></ul>
+              <div class="project-links">
+                <button type="button" class="project-btn project-btn-primary project-watch"><i class="bi bi-play-fill"></i> Watch</button>
+                <a href="https://behavez.itch.io/revenge-of-thor" class="project-btn details-link" target="_blank" rel="noopener"><i class="bi bi-controller"></i> itch.io</a>
               </div>
-            </div><!-- End Portfolio Item -->
+              <a class="preview-link d-none" href="assets/img/portfolio/RoT-1024x768.mp4" data-type="video" title="Revenge of Thor - 2D platformer made in unreal using Paper2D." tabindex="-1" aria-hidden="true"></a>
+            </div>
+          </article><!-- End Revenge of Thor -->
 
-          </div><!-- End Portfolio Container -->
-
-        </div>
+        </div><!-- End Project List -->
 
       </div>
 
@@ -463,12 +433,10 @@
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
   <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
   <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
   <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 
   <!-- Main JS File -->

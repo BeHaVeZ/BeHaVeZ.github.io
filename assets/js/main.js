@@ -270,22 +270,6 @@
   window.addEventListener('load', () => AOS.refresh());
 
   /**
-   * Init typed.js
-   */
-  const selectTyped = document.querySelector('.typed');
-  if (selectTyped) {
-    let typed_strings = selectTyped.getAttribute('data-typed-items');
-    typed_strings = typed_strings.split(',');
-    new Typed('.typed', {
-      strings: typed_strings,
-      loop: true,
-      typeSpeed: 100,
-      backSpeed: 50,
-      backDelay: 2000
-    });
-  }
-
-  /**
    * Initiate Pure Counter
    */
   new PureCounter();
@@ -337,16 +321,7 @@
     let activePortfolioContent = null;
 
     function getFilteredPortfolioContents() {
-      const activeFilter = document.querySelector('.portfolio .isotope-filters .filter-active')?.getAttribute('data-filter') ?? '*';
-
-      return Array.from(document.querySelectorAll('.portfolio .portfolio-item'))
-        .filter(function(item) {
-          return activeFilter === '*' || item.matches(activeFilter);
-        })
-        .map(function(item) {
-          return item.querySelector('.portfolio-content');
-        })
-        .filter(Boolean);
+      return Array.from(document.querySelectorAll('.portfolio .project-row'));
     }
 
     function updatePortfolioModalNav() {
@@ -399,8 +374,8 @@
       closeImageLightbox();
       stopModalVideo();
 
-      const title = portfolioContent.querySelector('h4')?.textContent.trim() ?? '';
-      const description = portfolioContent.querySelector('p')?.textContent.trim() ?? '';
+      const title = portfolioContent.querySelector('.project-title')?.textContent.trim() ?? '';
+      const description = portfolioContent.querySelector('.project-summary')?.textContent.trim() ?? '';
       const previewLink = portfolioContent.querySelector('.preview-link');
       const projectLink = portfolioContent.querySelector('.details-link:not([data-detail-page="true"])');
       const detailPageLink = portfolioContent.querySelector('.detail-page-link, .details-link[data-detail-page="true"]');
@@ -539,61 +514,28 @@
       }
     });
 
-    document.querySelectorAll('.portfolio .portfolio-content').forEach(function(portfolioContent) {
-      const title = portfolioContent.querySelector('h4')?.textContent.trim();
+    // Each project row opens the details popup from its media and its Watch/View button;
+    // the text and links stay ordinary page content.
+    document.querySelectorAll('.portfolio .project-row').forEach(function(projectRow) {
+      const media = projectRow.querySelector('.project-media');
+      const watchButton = projectRow.querySelector('.project-watch');
 
-      portfolioContent.setAttribute('tabindex', '0');
-      portfolioContent.setAttribute('role', 'button');
-      if (title) {
-        portfolioContent.setAttribute('aria-label', `Open details for ${title}`);
-      }
-
-      portfolioContent.addEventListener('click', function(e) {
-        if (e.target.closest('a')) {
-          return;
-        }
-
-        openPortfolioModal(this);
+      media?.addEventListener('click', function() {
+        openPortfolioModal(projectRow);
       });
 
-      portfolioContent.addEventListener('keydown', function(e) {
+      media?.addEventListener('keydown', function(e) {
         if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault();
-          openPortfolioModal(this);
+          openPortfolioModal(projectRow);
         }
+      });
+
+      watchButton?.addEventListener('click', function() {
+        openPortfolioModal(projectRow);
       });
     });
   }
-
-  /**
-   * Init isotope layout and filters
-   */
-  document.querySelectorAll('.isotope-layout').forEach(function(isotopeItem) {
-    let layout = isotopeItem.getAttribute('data-layout') ?? 'masonry';
-    let filter = isotopeItem.getAttribute('data-default-filter') ?? '*';
-    let sort = isotopeItem.getAttribute('data-sort') ?? 'original-order';
-
-    const initIsotope = new Isotope(isotopeItem.querySelector('.isotope-container'), {
-      itemSelector: '.isotope-item',
-      layoutMode: layout,
-      filter: filter,
-      sortBy: sort
-    });
-
-    isotopeItem.querySelectorAll('.isotope-filters li').forEach(function(filters) {
-      filters.addEventListener('click', function() {
-        isotopeItem.querySelector('.isotope-filters .filter-active').classList.remove('filter-active');
-        this.classList.add('filter-active');
-        initIsotope.arrange({
-          filter: this.getAttribute('data-filter')
-        });
-        if (typeof aosInit === 'function') {
-          aosInit();
-        }
-      }, false);
-    });
-
-  });
 
   /**
    * Init swiper sliders
